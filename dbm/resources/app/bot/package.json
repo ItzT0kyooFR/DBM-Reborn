@@ -1,0 +1,12 @@
+{
+  "name": "discord-bot-maker-bot",
+  "author": "ItzT0kyooFR",
+  "main": "bot.js",
+  "version": "2.1.7",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "fstorm": "latest",
+    "jimp": "latest"
+  },
+  "is-music-bot": false
+}

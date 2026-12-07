@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Local DBM project runtime (this workspace doubles as a bot project)
+data/
+backups/
+*.log
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+
+# Installer build outputs (Setup.exe + zips go to GitHub Releases only)
+installer/payload/
+installer/dist/
+installer/_*.js
+installer/_*.json
+
+# Editor / OS
+.cursor/
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Misc local
+*.tmp
+*.bak
+crash_bot_test.js

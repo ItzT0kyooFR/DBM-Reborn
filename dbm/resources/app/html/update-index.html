@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+  <link
+    rel="stylesheet"
+    type="text/css"
+    href="../style/semantic/dist/semantic.css"
+  />
+  <head>
+    <meta charset="UTF-8" />
+    <title>DBM Reborn — Update</title>
+  </head>
+  <body style="overflow: scroll">
+    <div id="contents" style="padding: 16px; text-align: center">
+      <img
+        src="../style/img/DBM_Reborn_Logo.png"
+        alt="DBM Reborn"
+        style="display: block; margin: 0 auto; width: 260px; height: auto"
+      />
+      <div
+        class="help_mainHeader"
+        style="text-align: center; padding: 12px 0 28px; margin: 0"
+      >
+        Welcome to DBM Reborn!
+      </div>
+      <div style="text-align: left">
+        <div class="help_textContainer">
+          <span class="help_textContainerHeader">What is DBM Reborn?</span>
+          <p class="help_text">
+            DBM Reborn is a maintained fork of Discord Bot Maker 4.0 (© Robert
+            Borghese), based on DBM-v14 by Shadow, brought up to date for
+            discord.js v14 by ItzT0kyooFR.<br /><br />
+
+            It keeps the classic DBM workflow while fixing broken actions,
+            refreshing the editor UI, and shipping Reborn-ready mods.
+          </p>
+        </div>
+        <br />
+        <div class="help_textContainer">
+          <span class="help_textContainerHeader">Editor &amp; Themes</span>
+          <p class="help_text">
+            • Glass UI on Settings and Tools panels<br />
+            • Themes: Default, Reborn (glass), and Legacy (classic blue tabs)<br />
+            • Stable nav tab sizing (no hover shrink)<br />
+            • Updated About credits for DBM Reborn
+          </p>
+        </div>
+        <br />
+        <div class="help_textContainer">
+          <span class="help_textContainerHeader">Bot &amp; Mods</span>
+          <p class="help_text">
+            • Full discord.js v14 compatibility (slash, menus, modals, polls,
+            components v2…)<br />
+            • Error Handler extension (async error capture)<br />
+            • Custom Bot Intents mask (21 intents + migration)<br />
+            • Bot Presence extension<br />
+            • Audio modules stubbed via Disable Audio (no native bot.js edits)<br />
+            • Store Member / Server / Role info fixes (presence, URL formats)
+          </p>
+        </div>
+        <br />
+        <div class="help_textContainer">
+          <span class="help_textContainerHeader">Final Info</span>
+          <p class="help_text">
+            This page appears once on first open. Next time you launch Discord Bot
+            Maker, you go straight to your most recent project.<br /><br />
+
+            View again anytime via
+            <span class="help_highlightText">About &gt; Update Information</span>.<br /><br />
+
+            Docs: <span class="help_highlightText">https://dbm.t0kyoo.fr</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+  <link
+    rel="stylesheet"
+    type="text/css"
+    id="maintheme"
+    href="../../../themes/Default/main.css"
+  />
+  <script>
+    if (typeof module === "object") {
+      window.module = module;
+      module = undefined;
+    }
+  </script>
+  <script type="text/javascript" src="../lib/jquery/jquery.min.js"></script>
+  <script
+    type="text/javascript"
+    src="../style/semantic/dist/semantic.min.js"
+  ></script>
+  <script type="text/javascript">
+    require("electron").ipcRenderer.on(
+      "modifyBodyHtml",
+      (event, html) => (document.getElementById("contents").innerHTML = html)
+    );
+  </script>
+  <script>
+    if (window.module) module = window.module;
+  </script>
+</html>

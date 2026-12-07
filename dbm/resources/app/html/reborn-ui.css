@@ -1,0 +1,1107 @@
+/* DBM Reborn overlay — layout + glass, original DBM palette */
+:root {
+  --reborn-accent: #99b3ff;
+  --reborn-radius: 8px;
+  --reborn-glass: rgba(0, 0, 0, 0.22);
+  --reborn-glass-border: rgba(255, 255, 255, 0.12);
+}
+
+*:focus-visible {
+  outline: 2px solid rgba(153, 179, 255, 0.7);
+  outline-offset: 2px;
+}
+
+/* Modern buttons on original colors — no heavy drop shadows */
+button.dbm_button,
+.ui.compact.labeled.icon.button,
+.ui.labeled.icon.button,
+.ui.icon.button,
+.ui.button {
+  box-shadow: none !important;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.08);
+  color: #eee !important;
+  text-shadow: none !important;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+button.dbm_button i.icon,
+.ui.compact.labeled.icon.button i.icon,
+.ui.labeled.icon.button i.icon,
+.ui.icon.button i.icon,
+.ui.button i.icon {
+  color: #eee !important;
+  opacity: 1 !important;
+}
+
+button.dbm_button:hover,
+.ui.compact.labeled.icon.button:hover,
+.ui.labeled.icon.button:hover,
+.ui.icon.button:hover,
+.ui.button:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #fff !important;
+}
+
+button.dbm_button:hover i.icon,
+.ui.button:hover i.icon {
+  color: #fff !important;
+}
+
+button.dbm_button:active,
+.ui.compact.labeled.icon.button:active,
+.ui.labeled.icon.button:active,
+.ui.button:active {
+  transform: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff !important;
+}
+
+/* ---- Modern inputs + labels (glass) ---- */
+span.dbminputlabel,
+div.dbminputlabel {
+  display: inline-block;
+  margin: 0 0 6px 0 !important;
+  padding: 0 !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(238, 238, 238, 0.72) !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  line-height: 1.2;
+}
+
+span.dbmdropdownlabel {
+  z-index: auto !important;
+  padding-bottom: 0 !important;
+}
+
+/* Pill wraps the whole pretty checkbox (box + text together) */
+.pretty {
+  position: relative !important;
+  display: inline-block !important;
+  margin: 0 !important;
+  padding: 8px 12px 8px 10px !important;
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  min-height: 34px;
+  line-height: 1.2 !important;
+  box-sizing: border-box;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+label.dbmcheckboxlabel {
+  display: inline-block !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #ddd !important;
+  line-height: 1.2 !important;
+  min-height: 0 !important;
+  text-indent: 1.55em !important;
+}
+
+/* Undo legacy theme 23px offset — keep pretty's own positioning */
+label.dbmcheckboxlabel:before,
+label.dbmcheckboxlabel:after {
+  margin-top: 0 !important;
+  margin-left: 0 !important;
+  padding-top: 0 !important;
+}
+
+i.dbmcheckboxicon {
+  margin-top: 0 !important;
+  margin-left: 0 !important;
+}
+
+.pretty .state {
+  margin: 0 !important;
+}
+
+.pretty .state label:before,
+.pretty .state label:after,
+.pretty.p-icon .state .icon {
+  left: 10px !important; /* match .pretty horizontal padding */
+  top: 50% !important;
+  margin-top: calc(-0.5em - 1px) !important;
+}
+
+.reborn-folder-styles .pretty,
+.reborn-folder-color-toggle .pretty {
+  margin: 0 !important;
+}
+
+input.dbm_input,
+input.settings,
+input.round,
+input#alias-input,
+input.moduleManageInput,
+textarea.dbm_input {
+  height: 36px !important;
+  min-height: 36px !important;
+  padding: 8px 12px !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  background: rgba(0, 0, 0, 0.28) !important;
+  background-color: rgba(0, 0, 0, 0.28) !important;
+  background-image: none !important;
+  color: #eee !important;
+  box-shadow: none !important;
+  transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+input.dbm_input::placeholder,
+input.settings::placeholder,
+input.round::placeholder {
+  color: rgba(238, 238, 238, 0.35) !important;
+}
+
+input.dbm_input:hover,
+input.settings:hover,
+input.round:hover {
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  background: rgba(0, 0, 0, 0.34) !important;
+}
+
+input.dbm_input:focus,
+input.settings:focus,
+input.round:focus,
+input.dbm_input:focus-visible,
+input.settings:focus-visible {
+  outline: none !important;
+  border-color: rgba(153, 179, 255, 0.55) !important;
+  background: rgba(0, 0, 0, 0.38) !important;
+  box-shadow: 0 0 0 3px rgba(153, 179, 255, 0.15) !important;
+}
+
+/* Token / size inputs joined to a side button */
+input.settings#settings-token,
+input.settings#editorcontentsize,
+input.settings#editorzoom,
+.reborn-token-row input {
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+.reborn-token-row .ui.button,
+.reborn-token-row button {
+  border-top-left-radius: 0 !important;
+  border-bottom-left-radius: 0 !important;
+  border-left: none !important;
+  min-height: 36px !important;
+}
+
+/* Semantic dropdowns next to modern fields */
+.ui.fluid.dropdown,
+select.ui.dropdown {
+  border-radius: 8px !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  background: rgba(0, 0, 0, 0.28) !important;
+  min-height: 36px !important;
+  box-shadow: none !important;
+}
+
+#Settings .tab-content .dbminputlabel {
+  color: rgba(238, 238, 238, 0.72) !important;
+}
+
+.tabs label.tablabel,
+.tabs .tab-content,
+dbm-container {
+  border-radius: var(--reborn-radius);
+}
+
+/* ---- Top bar / nav ---- */
+#id_tabs_main {
+  text-align: left !important;
+  padding: 10px 16px 0 16px !important;
+}
+
+.reborn-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.reborn-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.reborn-brand img {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.reborn-brand-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.reborn-brand-sub {
+  font-size: 11px;
+  color: var(--reborn-accent);
+  margin-left: 4px;
+  font-weight: 500;
+}
+
+.reborn-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.reborn-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  background: var(--reborn-glass);
+  border: 1px solid var(--reborn-glass-border);
+  color: #ccc;
+  max-width: 280px;
+}
+
+.reborn-chip .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #888;
+  flex-shrink: 0;
+}
+
+.reborn-chip.ok .dot {
+  background: #43b581;
+}
+
+.reborn-chip.run .dot {
+  background: #5087d4;
+}
+
+.reborn-chip-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Layout only — colors / glass come from the active theme */
+#id_tabs.ui.blue.buttons {
+  display: flex !important;
+  width: 100% !important;
+}
+
+#id_tabs > .ui.button {
+  flex: 1;
+  width: auto !important;
+}
+
+.reborn-settings-card {
+  background: var(--reborn-glass);
+  border: 1px solid var(--reborn-glass-border);
+  border-radius: var(--reborn-radius);
+  padding: 12px 14px;
+  margin-bottom: 12px;
+}
+
+.reborn-settings-card h5 {
+  margin: 0 0 10px 0;
+  font-size: 13px;
+  color: #fff;
+}
+
+.reborn-dev-btn {
+  margin-left: 8px;
+}
+
+.reborn-token-row {
+  display: flex;
+  align-items: stretch;
+}
+
+.reborn-token-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+#No_Project .reborn-welcome {
+  max-width: 460px;
+  margin: 8% auto 0 auto;
+  padding: 28px 28px 24px 28px;
+  text-align: center;
+  background: var(--reborn-glass);
+  border: 1px solid var(--reborn-glass-border);
+  border-radius: 12px;
+}
+
+#No_Project .reborn-welcome img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 12px;
+  position: static;
+}
+
+#No_Project .reborn-welcome h2 {
+  margin: 0 0 6px 0;
+  font-size: 22px;
+  color: #fff;
+}
+
+#No_Project .reborn-welcome p {
+  margin: 0 0 20px 0;
+  color: #aaa;
+}
+
+#No_Project .reborn-welcome .ui.button {
+  margin: 4px;
+}
+
+#toolsLastUpdate {
+  font-size: 12px;
+  color: #aaa;
+  margin: 0 0 10px 0;
+}
+
+/* ---- Commands / Events side + editor ---- */
+div.action-holder.reborn-side,
+div.event-action-holder.reborn-side {
+  position: absolute;
+  left: 6px;
+  top: 4px;
+  bottom: 4px;
+  width: 232px;
+  max-width: 232px;
+  height: auto;
+  padding: 0;
+  box-sizing: border-box;
+  z-index: 2;
+}
+
+.reborn-side-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 12px 10px 10px 10px;
+  background: rgba(0, 0, 0, 0.38);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  box-sizing: border-box;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.035);
+  overflow: hidden;
+}
+
+.reborn-side-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.reborn-side-title {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #d7deea;
+}
+
+.reborn-side-btns {
+  display: flex;
+  gap: 6px;
+  margin: 0 0 8px 0;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.reborn-side-btns .ui.button {
+  height: 30px !important;
+  min-height: 30px !important;
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: 100%;
+  padding: 0 8px !important;
+  margin: 0 !important;
+  flex: 1 1 0;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  text-overflow: ellipsis;
+  font-size: 11px !important;
+  line-height: 1 !important;
+  position: relative;
+  z-index: 1;
+}
+.reborn-side-btns .ui.button > .icon {
+  margin: 0 !important;
+  opacity: 1 !important;
+  color: #eee !important;
+  font-size: 12px !important;
+  flex-shrink: 0;
+}
+.reborn-side-btns .ui.button > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.reborn-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.reborn-search-wrap {
+  position: relative;
+  margin-bottom: 6px;
+}
+
+.reborn-search-wrap > .search.icon {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.45;
+  margin: 0 !important;
+  font-size: 12px !important;
+}
+
+.reborn-search-wrap input {
+  width: 100%;
+  height: 32px;
+  padding: 0 8px 0 28px !important;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 6px !important;
+  color: #eee !important;
+}
+
+.reborn-side-meta {
+  font-size: 11px;
+  color: #8f97a8;
+  margin: 0 0 6px 2px;
+}
+
+.reborn-side-meta::after {
+  content: " items";
+}
+
+#myactions.actionslist,
+#emyactions.actionslist {
+  flex: 1 1 auto !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  overflow: auto !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 2px 0 0 0 !important;
+  margin: 0 !important;
+}
+
+#myactions button.cmdevtbutton,
+#emyactions button.cmdevtbutton {
+  width: 100% !important;
+  margin: 2px 0 !important;
+  border-radius: 5px !important;
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+  box-shadow: none !important;
+  min-height: 32px;
+  padding-top: 6px !important;
+  padding-bottom: 6px !important;
+  padding-right: 8px !important;
+  padding-left: 8px; /* no !important — DBM nest indent must win */
+  color: #eee !important;
+  background-image: none !important;
+}
+
+#myactions button.cmdevtbutton.generic,
+#emyactions button.cmdevtbutton.generic {
+  color: inherit !important; /* allow DBM / our inline folder color */
+}
+
+#myactions button.cmdevtbutton.odd,
+#emyactions button.cmdevtbutton.odd {
+  background: rgba(255, 255, 255, 0.05) !important;
+  background-image: none !important;
+}
+
+#myactions button.cmdevtbutton.even,
+#emyactions button.cmdevtbutton.even {
+  background: rgba(0, 0, 0, 0.22) !important;
+  background-image: none !important;
+}
+
+#myactions button.cmdevtbutton:hover,
+#emyactions button.cmdevtbutton:hover {
+  background: rgba(255, 255, 255, 0.11) !important;
+  background-image: none !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+  box-shadow: none !important;
+}
+
+/* Keep native animatedpadding / nest indent — do not force padding-left: 0 */
+
+/* Selection blue — once. Hover stays neutral so it doesn't stack. */
+#myactions button.cmdevtbutton.active,
+#emyactions button.cmdevtbutton.active,
+#myactions button.cmdevtbutton.selected,
+#emyactions button.cmdevtbutton.selected {
+  background: rgba(153, 179, 255, 0.2) !important;
+  background-image: none !important;
+  border-color: rgba(153, 179, 255, 0.4) !important;
+  box-shadow: none !important;
+}
+
+#myactions button.cmdevtbutton.active:hover,
+#emyactions button.cmdevtbutton.active:hover,
+#myactions button.cmdevtbutton.selected:hover,
+#emyactions button.cmdevtbutton.selected:hover {
+  background: rgba(153, 179, 255, 0.2) !important;
+  border-color: rgba(153, 179, 255, 0.4) !important;
+}
+
+#myactions button.cmdevtbutton.generic,
+#emyactions button.cmdevtbutton.generic {
+  font-weight: 600;
+  background-image: none !important;
+}
+
+/* Default gold ONLY on real folders (id), never on commands that happen to have .generic */
+#myactions button[id^="commandfolder-"]:not([data-reborn-accent]),
+#emyactions button[id^="eventfolder-"]:not([data-reborn-accent]),
+#myactions button.cmdevtbutton[id^="commandfolder-"]:not([data-reborn-accent]),
+#emyactions button.cmdevtbutton[id^="eventfolder-"]:not([data-reborn-accent]) {
+  background: rgba(210, 160, 70, 0.16) !important;
+  border-color: rgba(210, 160, 70, 0.35) !important;
+  color: #f3d9a0 !important;
+}
+
+#myactions button[id^="commandfolder-"]:not([data-reborn-accent]) svg,
+#emyactions button[id^="eventfolder-"]:not([data-reborn-accent]) svg,
+#myactions button[id^="commandfolder-"]:not([data-reborn-accent]) svg *,
+#emyactions button[id^="eventfolder-"]:not([data-reborn-accent]) svg * {
+  fill: #f3d9a0 !important;
+  color: #f3d9a0 !important;
+}
+
+/* Custom accent — folders only (id). Thick outline ONLY with .reborn-folder-box */
+#myactions button[data-reborn-accent][id^="commandfolder-"],
+#emyactions button[data-reborn-accent][id^="eventfolder-"],
+#myactions button[data-reborn-accent][id^="commandfolder-"].odd,
+#emyactions button[data-reborn-accent][id^="eventfolder-"].odd,
+#myactions button[data-reborn-accent][id^="commandfolder-"].even,
+#emyactions button[data-reborn-accent][id^="eventfolder-"].even,
+#myactions button[data-reborn-accent][id^="commandfolder-"]:hover,
+#emyactions button[data-reborn-accent][id^="eventfolder-"]:hover,
+#myactions button[data-reborn-accent][id^="commandfolder-"].active,
+#emyactions button[data-reborn-accent][id^="eventfolder-"].active,
+#myactions button[data-reborn-accent][id^="commandfolder-"].selected,
+#emyactions button[data-reborn-accent][id^="eventfolder-"].selected {
+  background: var(--folder-accent-bg) !important;
+  background-color: var(--folder-accent-bg) !important;
+  background-image: none !important;
+  border-color: var(--folder-accent-border) !important;
+  color: var(--folder-accent) !important;
+  box-shadow: none !important;
+}
+
+#myactions button[data-reborn-accent].reborn-folder-box,
+#emyactions button[data-reborn-accent].reborn-folder-box,
+#myactions button[data-reborn-accent][id^="commandfolder-"].reborn-folder-box,
+#emyactions button[data-reborn-accent][id^="eventfolder-"].reborn-folder-box {
+  box-shadow: inset 0 0 0 1px var(--folder-accent-border) !important;
+}
+
+#myactions button[data-reborn-accent][id^="commandfolder-"] svg,
+#emyactions button[data-reborn-accent][id^="eventfolder-"] svg,
+#myactions button[data-reborn-accent][id^="commandfolder-"] svg *,
+#emyactions button[data-reborn-accent][id^="eventfolder-"] svg *,
+#myactions button[data-reborn-accent][id^="commandfolder-"] i.icon,
+#emyactions button[data-reborn-accent][id^="eventfolder-"] i.icon {
+  fill: var(--folder-accent) !important;
+  stroke: var(--folder-accent) !important;
+  color: var(--folder-accent) !important;
+  opacity: 1 !important;
+}
+
+/* Never let commands keep folder-box look */
+#myactions button[id^="command-"].reborn-folder-box,
+#emyactions button[id^="event-"].reborn-folder-box,
+#myactions button[data-reborn-child].reborn-folder-box,
+#emyactions button[data-reborn-child].reborn-folder-box {
+  box-shadow: none !important;
+}
+
+/* Child command tint disabled — keep native black boxes */
+#myactions button[id^="command-"],
+#emyactions button[id^="event-"] {
+  box-shadow: none !important;
+}
+
+.reborn-folder-preview.reborn-folder-box {
+  background: var(--folder-accent-bg, rgba(153, 179, 255, 0.22)) !important;
+  border-color: var(--folder-accent-border, rgba(153, 179, 255, 0.55)) !important;
+}
+
+
+
+.reborn-empty {
+  display: none !important;
+  margin-top: 8px;
+  padding: 10px 8px;
+  text-align: center;
+  font-size: 12px;
+  color: #aaa;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+}
+
+.reborn-empty.visible {
+  display: block !important;
+}
+
+/* Commands / Events need a positioning context for absolute side/editor */
+#Commands.page,
+#Events.page {
+  position: relative;
+  height: calc(100vh - 72px);
+  min-height: 380px;
+  overflow: hidden;
+}
+
+.reborn-editor {
+  position: absolute !important;
+  left: 244px !important;
+  right: 6px !important;
+  top: 4px !important;
+  bottom: 4px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+.reborn-editor-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+.reborn-editor-form {
+  flex: 0 0 auto;
+  padding: 10px 12px;
+  background: rgba(0, 0, 0, 0.32);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+
+.reborn-form-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(160px, 1fr) auto;
+  grid-template-areas:
+    "name type params"
+    "desc desc restrict"
+    "perm1 perm2 perm2";
+  gap: 8px 12px;
+  align-items: end;
+}
+
+.reborn-form-grid-event {
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "ename etrigger"
+    "etemp etemp2";
+}
+
+.rf-name { grid-area: name; }
+.rf-type { grid-area: type; }
+.rf-params { grid-area: params; }
+.rf-desc { grid-area: desc; }
+.rf-restrict { grid-area: restrict; }
+.rf-perm1 { grid-area: perm1; }
+.rf-perm2 { grid-area: perm2; }
+.rf-ename { grid-area: ename; }
+.rf-etrigger { grid-area: etrigger; }
+.rf-etemp { grid-area: etemp; }
+.rf-etemp2 { grid-area: etemp2; }
+
+.reborn-form-grid .dbminputlabel {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.reborn-form-grid .dbm_input,
+.reborn-form-grid select.ui.dropdown,
+.reborn-form-grid .ui.fluid.dropdown {
+  width: 100% !important;
+  min-height: 34px;
+  height: 34px !important;
+}
+
+.reborn-form-grid #paramsbutton {
+  width: 100%;
+  min-height: 34px;
+  white-space: normal;
+  line-height: 1.2;
+}
+
+/* Actions pane — box visible, toolbar on top-right border (no sky gap) */
+.reborn-actions-pane {
+  flex: 1 1 auto;
+  min-height: 180px;
+  overflow: auto;
+  display: block;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  position: relative;
+}
+
+.reborn-actions-pane action-list-input {
+  display: block !important;
+  height: auto !important;
+  min-height: 200px;
+  padding-top: 0 !important;
+  overflow: visible;
+  position: relative;
+}
+
+/* Buttons sit on the top-right edge of the list box */
+.reborn-actions-pane div.actionbuttongroup {
+  float: right !important;
+  position: relative !important;
+  z-index: 5 !important;
+  margin: 0 6px -14px 0 !important;
+  padding: 0 !important;
+}
+
+div.dbmactionslabel {
+  display: inline-block !important;
+  margin: 0 0 10px 0 !important;
+  padding: 0 !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(238, 238, 238, 0.85) !important;
+  text-shadow: none !important;
+  line-height: 28px !important;
+}
+
+/* Toolbar tint only — keep native Semantic size/layout */
+.reborn-actions-pane .ui.dbm_animated_button_action_list {
+  position: relative;
+  z-index: 5;
+  background: rgba(40, 42, 46, 0.98) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  box-shadow: none !important;
+  border-radius: 6px !important;
+}
+
+.reborn-actions-pane .ui.dbm_animated_button_action_list:hover {
+  background: rgba(70, 74, 80, 1) !important;
+}
+
+.reborn-actions-pane .ui.dbm_animated_button_action_list > .icon {
+  color: #eee !important;
+  opacity: 1 !important;
+}
+
+/* Glass ACTIONS box — DBM JS owns height */
+.reborn-actions-pane div.actionslist,
+action-list-input div.actionslist {
+  clear: both !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+  background-color: rgba(0, 0, 0, 0.34) !important;
+  background-image: none !important;
+}
+
+.reborn-actions-pane div.actionslist button,
+action-list-input div.actionslist button {
+  text-shadow: none !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+  background-image: none !important;
+  transition: background 0.15s ease, border-color 0.15s ease !important;
+}
+
+.reborn-actions-pane div.actionslist button.odd,
+action-list-input div.actionslist button.odd {
+  background: rgba(255, 255, 255, 0.05) !important;
+  background-image: none !important;
+}
+
+.reborn-actions-pane div.actionslist button.even,
+action-list-input div.actionslist button.even {
+  background: rgba(0, 0, 0, 0.18) !important;
+  background-image: none !important;
+}
+
+.reborn-actions-pane div.actionslist button.actionsbutton,
+action-list-input div.actionslist button.actionsbutton {
+  box-shadow: none !important;
+}
+
+.reborn-actions-pane div.actionslist button.actionsbutton:hover,
+action-list-input div.actionslist button.actionsbutton:hover {
+  background: rgba(153, 179, 255, 0.12) !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  border-bottom-color: rgba(153, 179, 255, 0.25) !important;
+}
+
+.reborn-actions-pane div.actionslist button.active,
+action-list-input div.actionslist button.active {
+  background: rgba(153, 179, 255, 0.22) !important;
+  background-image: none !important;
+  box-shadow: inset 3px 0 0 #99b3ff !important;
+}
+
+.reborn-actions-pane div.actionslist button.actionListHole,
+action-list-input div.actionslist button.actionListHole {
+  background: transparent !important;
+  background-image: none !important;
+  border-bottom-color: transparent !important;
+}
+
+.reborn-actions-pane div.actionslist button div.expanded_row2_container,
+action-list-input div.actionslist button div.expanded_row2_container {
+  color: rgba(204, 204, 204, 0.85) !important;
+}
+
+.reborn-actions-pane div.actionslist button div.expanded_actionname_container,
+action-list-input div.actionslist button div.expanded_actionname_container {
+  text-decoration: none !important;
+  font-weight: 600 !important;
+}
+
+#command-folder-content.reborn-editor,
+#event-folder-content.reborn-editor {
+  overflow: auto;
+  padding: 10px !important;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+}
+
+.reborn-folder-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 720px;
+}
+
+.reborn-folder-preview {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 14px;
+  background: rgba(0, 0, 0, 0.42);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.reborn-folder-preview > .icon {
+  margin: 0 !important;
+  font-size: 18px !important;
+  opacity: 1 !important;
+  color: #f3d9a0;
+}
+
+.reborn-folder-preview > span {
+  font-size: 15px;
+  color: #f3d9a0;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+.reborn-folder-card {
+  padding: 12px 14px;
+  background: rgba(0, 0, 0, 0.32);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+
+.reborn-folder-card .dbminputlabel,
+.reborn-folder-section-title {
+  display: block;
+  margin: 0 0 8px 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #aeb6c6;
+}
+
+.reborn-folder-card .dbm_input {
+  width: 100% !important;
+  height: 34px !important;
+  box-sizing: border-box;
+}
+
+.reborn-folder-styles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.reborn-folder-styles dbm-checkbox,
+.reborn-folder-color-toggle dbm-checkbox {
+  float: none !important;
+  margin: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+.reborn-folder-styles label.dbmcheckboxlabel,
+.reborn-folder-color-toggle label.dbmcheckboxlabel {
+  margin: 0 !important;
+}
+
+.reborn-folder-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+@media (max-width: 900px) {
+  .reborn-folder-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.reborn-folder-color-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.reborn-folder-color {
+  width: 42px !important;
+  height: 34px !important;
+  padding: 0 !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  border-radius: 6px !important;
+  background: transparent !important;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.reborn-folder-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.reborn-folder-swatch {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+  padding: 0;
+  background: var(--swatch, #fff);
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.25);
+}
+
+.reborn-folder-swatch:hover,
+.reborn-folder-swatch.active {
+  outline: 2px solid rgba(153, 179, 255, 0.85);
+  outline-offset: 1px;
+}
+
+.reborn-folder-color-toggle {
+  margin-top: 8px;
+}
+
+.reborn-folder-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.reborn-folder-icon-btn {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: #ddd;
+  cursor: pointer;
+  padding: 0;
+}
+
+.reborn-folder-icon-btn > .icon {
+  margin: 0 !important;
+  opacity: 1 !important;
+  color: inherit !important;
+  font-size: 14px !important;
+}
+
+.reborn-folder-icon-btn:hover,
+.reborn-folder-icon-btn.active {
+  background: rgba(153, 179, 255, 0.18);
+  border-color: rgba(153, 179, 255, 0.4);
+  color: #fff;
+}
+.reborn-folder-color-toggle {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+

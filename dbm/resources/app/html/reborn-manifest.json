@@ -1,0 +1,1601 @@
+{
+  "version": "4.0.0-reborn.1",
+  "generatedAt": "2026-12-07T21:44:36.752Z",
+  "files": [
+    {
+      "path": "actions/action_anchor.js",
+      "size": 6591,
+      "sha1": "4181e65e4bff604cb8ab32958ad5a0daf2911129"
+    },
+    {
+      "path": "actions/action_container.js",
+      "size": 6726,
+      "sha1": "d953fb96bb4e3ad73fa390daa25a59b3c0e510b5"
+    },
+    {
+      "path": "actions/add_commas_to_number.js",
+      "size": 7698,
+      "sha1": "036f74d25646c789191c4b9c43929c7a03a9caf4"
+    },
+    {
+      "path": "actions/add_giveaway_exempt_permission.js",
+      "size": 7146,
+      "sha1": "56b8a971d4c62220a0cd048fc1e32364e0729830"
+    },
+    {
+      "path": "actions/add_giveaway_multiplier.js",
+      "size": 6656,
+      "sha1": "2d1eab731369fcf6aa322be0014ebc9f0e406b4c"
+    },
+    {
+      "path": "actions/add_giveaway_requirement.js",
+      "size": 5867,
+      "sha1": "2adc3a5d33261bf18ef34a1d543e5c4962f8bf7e"
+    },
+    {
+      "path": "actions/add_item_to_list.js",
+      "size": 8154,
+      "sha1": "19f4ea2610100e7db6761417661a591990a54fe3"
+    },
+    {
+      "path": "actions/add_item_to_object.js",
+      "size": 7283,
+      "sha1": "f57ff6e41e30cdc2816c7b3427ccce493d6097af"
+    },
+    {
+      "path": "actions/add_items_to_object.js",
+      "size": 7851,
+      "sha1": "97fea31ba92cb33d1d75c1d6cd3f2b6f0731c5e9"
+    },
+    {
+      "path": "actions/add_member_role.js",
+      "size": 7149,
+      "sha1": "c85b55f6285e6bcb40c20e3d99e67274b1488f4b"
+    },
+    {
+      "path": "actions/add_member_to_thread.js",
+      "size": 6736,
+      "sha1": "3f364094f99994dafbf2ca1681667ddac99f0210"
+    },
+    {
+      "path": "actions/add_reaction.js",
+      "size": 9334,
+      "sha1": "f2a4d7aeb99806d8d32f92c953b5e02bc5b37b62"
+    },
+    {
+      "path": "actions/advanced_math_operation.js",
+      "size": 11498,
+      "sha1": "ff72948e6eb0a3ecc8a53d46f5e6fde871bba3ee"
+    },
+    {
+      "path": "actions/anchor_create.js",
+      "size": 7028,
+      "sha1": "b8272c98044186ef9b151840e9b971cc281069a8"
+    },
+    {
+      "path": "actions/archive_thread.js",
+      "size": 7065,
+      "sha1": "50dc64b690230bd0ff08c5707743f9bf0f3a6246"
+    },
+    {
+      "path": "actions/await_message_from_member.js",
+      "size": 9091,
+      "sha1": "3f1b383d741bb34bebe67809ce3f0778fde8c37c"
+    },
+    {
+      "path": "actions/await_reaction.js",
+      "size": 12309,
+      "sha1": "364213238b5b64af56d5f91aefc3a7d9ced0cd0c"
+    },
+    {
+      "path": "actions/await_response.js",
+      "size": 10929,
+      "sha1": "bee92f0ca37b886ae669daa185330361ef461553"
+    },
+    {
+      "path": "actions/ban_member.js",
+      "size": 7638,
+      "sha1": "c1a8f3051ac79231d56f710daff9b87b017e8bc8"
+    },
+    {
+      "path": "actions/basic_math_operation.js",
+      "size": 8158,
+      "sha1": "97523c491845920a7d95723bf2f565fb2cda763a"
+    },
+    {
+      "path": "actions/call_command_or_event.js",
+      "size": 7636,
+      "sha1": "8628fac0a2ec374ff5a04ab4296928b02f5b3779"
+    },
+    {
+      "path": "actions/cancel_giveaway.js",
+      "size": 3783,
+      "sha1": "5dc1aa7a23e712bc2325236f65f0eaa4c0d82793"
+    },
+    {
+      "path": "actions/change_global_prefix.js",
+      "size": 6275,
+      "sha1": "3f88370585d7653e3c96269db8db67b330de5307"
+    },
+    {
+      "path": "actions/change_server.js",
+      "size": 6323,
+      "sha1": "2edd61b8346d88f53e5544806cdf62f1f3db4b85"
+    },
+    {
+      "path": "actions/check_channel_data.js",
+      "size": 8857,
+      "sha1": "da3ad46719b87425d91854bdada7e15a25247cd0"
+    },
+    {
+      "path": "actions/check_giveaway.js",
+      "size": 5341,
+      "sha1": "439e608e81f8fe2929985dafdf9264c5cff2a6bc"
+    },
+    {
+      "path": "actions/check_global_data.js",
+      "size": 8608,
+      "sha1": "2d7408a508eca18045f93d36ba5bb093162c8675"
+    },
+    {
+      "path": "actions/check_if_command_exists.js",
+      "size": 7461,
+      "sha1": "21d7bdb4ca14de93f0bba5d3b993fe25389dcf6c"
+    },
+    {
+      "path": "actions/check_if_emoji_exists.js",
+      "size": 8401,
+      "sha1": "e3e6dab336763e833fe3cac998f31392d695c122"
+    },
+    {
+      "path": "actions/check_if_file_exists.js",
+      "size": 7017,
+      "sha1": "83146da8d50fd61230661a73f2c10d59efb85fd0"
+    },
+    {
+      "path": "actions/check_if_forwarded_message.js",
+      "size": 2544,
+      "sha1": "b993965ba8db3d11520c6153e89abca4b96856b7"
+    },
+    {
+      "path": "actions/check_if_member_has_role.js",
+      "size": 8076,
+      "sha1": "bc9caad02a1cb32806ac2f69d181294176053880"
+    },
+    {
+      "path": "actions/check_if_member_in_server.js",
+      "size": 7576,
+      "sha1": "2372a43076004d4e7f574177919631d4fd748efe"
+    },
+    {
+      "path": "actions/check_if_member.js",
+      "size": 12652,
+      "sha1": "2d652e5223240fffd50abfc48421cf8c90097353"
+    },
+    {
+      "path": "actions/check_if_message.js",
+      "size": 10494,
+      "sha1": "d2e7724ea376c14b763ccc18f3c7726edff34357"
+    },
+    {
+      "path": "actions/check_if_poll.js",
+      "size": 2307,
+      "sha1": "2c3afe90da223f3e1c639fe30894ef5f3dd7884a"
+    },
+    {
+      "path": "actions/check_if_user_reacted.js",
+      "size": 4484,
+      "sha1": "12114ec62366bb6cb70e0edd23bf41324c30cbfb"
+    },
+    {
+      "path": "actions/check_if_voice_message.js",
+      "size": 2439,
+      "sha1": "08b41428b86365c354792b04c0f63c039dea2fb1"
+    },
+    {
+      "path": "actions/check_member_data.js",
+      "size": 9412,
+      "sha1": "4ba2216d6f0fc16c72084e937b1ad1e24a0dc810"
+    },
+    {
+      "path": "actions/check_member_permissions.js",
+      "size": 7617,
+      "sha1": "4b7ba3a5d33c8f30b53f8995c1f2b71e7a203bac"
+    },
+    {
+      "path": "actions/check_member_timeout.js",
+      "size": 2363,
+      "sha1": "b3843390fc4ec5d70cb9c13afbefeb23650ccb34"
+    },
+    {
+      "path": "actions/check_message_data.js",
+      "size": 8857,
+      "sha1": "b7c209766720af9fd526fa2c66cb4370760dca70"
+    },
+    {
+      "path": "actions/check_parameters.js",
+      "size": 9543,
+      "sha1": "5dbfbaaa146b0809ee5bb1e9e4fb9c598982151e"
+    },
+    {
+      "path": "actions/check_role_permissions.js",
+      "size": 7581,
+      "sha1": "42f0490f3d60bb63462f653878d20ff6d759402c"
+    },
+    {
+      "path": "actions/check_server_data.js",
+      "size": 9418,
+      "sha1": "266048913f57002b9c19b699da3253774a5f56cc"
+    },
+    {
+      "path": "actions/check_super_reaction.js",
+      "size": 2935,
+      "sha1": "ea7207afb280a79f2e60a1f16773dd191268c508"
+    },
+    {
+      "path": "actions/check_variable_type.js",
+      "size": 11776,
+      "sha1": "9302ea74fce83554c7d99843498d8cde28da1225"
+    },
+    {
+      "path": "actions/check_variable.js",
+      "size": 14738,
+      "sha1": "85e5e8c759cc9025af3b80fbe6bd06f7a51e9221"
+    },
+    {
+      "path": "actions/clone_channel.js",
+      "size": 12602,
+      "sha1": "06c073dfedb21a206d48cfc098849cc500be0d24"
+    },
+    {
+      "path": "actions/comment.js",
+      "size": 7767,
+      "sha1": "0f03c5396e4878820845d04e4aef5b883c608e69"
+    },
+    {
+      "path": "actions/control_channel_data.js",
+      "size": 7737,
+      "sha1": "ac5234019994b4fc6c0ddc27c0253a7bfb8f4e07"
+    },
+    {
+      "path": "actions/control_database_data.js",
+      "size": 11397,
+      "sha1": "d6bd477602fbc70b3cf4adb4f2d20cda7b535918"
+    },
+    {
+      "path": "actions/control_global_data.js",
+      "size": 7422,
+      "sha1": "9cb0c4f93c23e0a417cd126d3c096507b88e6049"
+    },
+    {
+      "path": "actions/control_member_data.js",
+      "size": 7721,
+      "sha1": "a3b0ad2377bf10cf2c400909ab38e4f18b21467b"
+    },
+    {
+      "path": "actions/control_message_data.js",
+      "size": 7731,
+      "sha1": "c4c6c880c76a29470be067d2c6f83bb7a3553708"
+    },
+    {
+      "path": "actions/control_server_data.js",
+      "size": 7721,
+      "sha1": "b18095343be3b3b76176824cb1a220a7fdd21319"
+    },
+    {
+      "path": "actions/control_variable.js",
+      "size": 7616,
+      "sha1": "d0b59e11ff44eeda1d99887143af4f56aff1f39b"
+    },
+    {
+      "path": "actions/convert_list_to_text.js",
+      "size": 8346,
+      "sha1": "2da9684ef6c7086dfc729f89a01e5820dda960cc"
+    },
+    {
+      "path": "actions/convert_text_to_list.js",
+      "size": 7656,
+      "sha1": "c4c3f8d789736a7986fbcd81f687656d50a16742"
+    },
+    {
+      "path": "actions/convert_time.js",
+      "size": 12134,
+      "sha1": "19153d9c300c32c092c0ecabd7ec4753b2e8a3d2"
+    },
+    {
+      "path": "actions/convert_variable.js",
+      "size": 9076,
+      "sha1": "91818bbcd7fe6790bcb5daea44248efa826c02a4"
+    },
+    {
+      "path": "actions/create_automod_rule.js",
+      "size": 13309,
+      "sha1": "bfc537f333d94c96e1688d8782936b36af83ac2a"
+    },
+    {
+      "path": "actions/create_category_channel.js",
+      "size": 8014,
+      "sha1": "475ccc7abc29610f3363e5b3ab5640579e6c10fc"
+    },
+    {
+      "path": "actions/create_channel.js",
+      "size": 23310,
+      "sha1": "07c5a1e02869484961ac8db307c5df4c5ab57d4f"
+    },
+    {
+      "path": "actions/create_emoji.js",
+      "size": 7912,
+      "sha1": "430fd4b05f3f419b433c3cf7a3898633ddc793db"
+    },
+    {
+      "path": "actions/create_giveaway.js",
+      "size": 12007,
+      "sha1": "3462594028707c1faf8437ac34e658d3c3d02bc4"
+    },
+    {
+      "path": "actions/create_invite.js",
+      "size": 9068,
+      "sha1": "63177e461c676e8ac59f719446a887a348af1b52"
+    },
+    {
+      "path": "actions/create_list.js",
+      "size": 6938,
+      "sha1": "66a4807d0df8283b975a0899f9a0bf357736b785"
+    },
+    {
+      "path": "actions/create_object.js",
+      "size": 6900,
+      "sha1": "60237ac04f6ca8cfd2b8b26d143ad48481270072"
+    },
+    {
+      "path": "actions/create_post.js",
+      "size": 9278,
+      "sha1": "a99941f1b3849b18925c08ef947bd2624eda4dbf"
+    },
+    {
+      "path": "actions/create_role.js",
+      "size": 8794,
+      "sha1": "9b1ca1905e57f45e7feb4dc43c24f3fc06fa8a2b"
+    },
+    {
+      "path": "actions/create_scheduled_event.js",
+      "size": 8219,
+      "sha1": "d6f30d2154f168aa8ecc3da1c541ea188de3124a"
+    },
+    {
+      "path": "actions/create_sticker.js",
+      "size": 7263,
+      "sha1": "f2c3663aaa3dae74e11bf0c1260667339c51fa3c"
+    },
+    {
+      "path": "actions/create_thread.js",
+      "size": 8980,
+      "sha1": "a05692dfd3693b062d09ada2a9d050af3f4a2593"
+    },
+    {
+      "path": "actions/create_transcript.js",
+      "size": 36771,
+      "sha1": "f51478ef8346cf4341115031e2ff5a838052ed3f"
+    },
+    {
+      "path": "actions/create_variable.js",
+      "size": 8976,
+      "sha1": "c48fd129c10f80731011aaaf25eb4cac0ec348ab"
+    },
+    {
+      "path": "actions/create_voice_channel.js",
+      "size": 16925,
+      "sha1": "6f84d9463e56382bc3e74a8db0c916e5588ad689"
+    },
+    {
+      "path": "actions/create_webhook.js",
+      "size": 8232,
+      "sha1": "b12f98a935e27b80a4618500cc9aa410e1916011"
+    },
+    {
+      "path": "actions/crosspost_message.js",
+      "size": 6553,
+      "sha1": "72c3b7e1ce70180af8c900cf8eec8d38809fa9b6"
+    },
+    {
+      "path": "actions/delete_automod_rule.js",
+      "size": 2366,
+      "sha1": "f7e7a3ee0e6b01ecf992f4d32cc0605c0db06768"
+    },
+    {
+      "path": "actions/delete_bulk_messages.js",
+      "size": 9419,
+      "sha1": "8555fa1f178cc8fcf5cf4d11c85d7ec9adfb76df"
+    },
+    {
+      "path": "actions/delete_channel_data.js",
+      "size": 6638,
+      "sha1": "13ebc14245feab0c2066fdb14c93306c5b98eec9"
+    },
+    {
+      "path": "actions/delete_channel.js",
+      "size": 6635,
+      "sha1": "aa3a8429f016859e2e61a753d2bc741f7992e1a9"
+    },
+    {
+      "path": "actions/delete_emoji.js",
+      "size": 7871,
+      "sha1": "c2bf6983baec0d4381f1ac0bfbb28ac3933c9564"
+    },
+    {
+      "path": "actions/delete_giveaway.js",
+      "size": 3625,
+      "sha1": "9f6c984f8c725db84ead4272466c1be32aef77b2"
+    },
+    {
+      "path": "actions/delete_global_data.js",
+      "size": 6270,
+      "sha1": "1dc5862126fbd8e7a464f8d7fc3bc7e08183a2a0"
+    },
+    {
+      "path": "actions/delete_invite.js",
+      "size": 7181,
+      "sha1": "d1a0fd63183616ecace68bfd7df66ea1df891ed1"
+    },
+    {
+      "path": "actions/delete_item_from_object.js",
+      "size": 6677,
+      "sha1": "2c54942769af3a3c5c15202c6621adc113ee381f"
+    },
+    {
+      "path": "actions/delete_items_from_object.js",
+      "size": 7338,
+      "sha1": "8d952a6ddf2b9a32777cf51852e33162b989e6b2"
+    },
+    {
+      "path": "actions/delete_member_data.js",
+      "size": 6625,
+      "sha1": "c5e1b062ac2fb924b6605d9b4b29c9787d38c177"
+    },
+    {
+      "path": "actions/delete_message_data.js",
+      "size": 6638,
+      "sha1": "3bcf9fe951f084c7beb5cd81cba37ef923923d01"
+    },
+    {
+      "path": "actions/delete_message.js",
+      "size": 7009,
+      "sha1": "7d3e8a46db8e617b6dacbb1a1de27f3599422471"
+    },
+    {
+      "path": "actions/delete_role.js",
+      "size": 6588,
+      "sha1": "7d849ebc87350b094a07bdf98043fc2f8db89ec3"
+    },
+    {
+      "path": "actions/delete_scheduled_event.js",
+      "size": 2375,
+      "sha1": "d6bfc56f40b3b094f616a784a85a9e3df032cb2b"
+    },
+    {
+      "path": "actions/delete_server_data.js",
+      "size": 6625,
+      "sha1": "f589116e5702907cdebb9f50e18dee214b7b4c2d"
+    },
+    {
+      "path": "actions/delete_server.js",
+      "size": 6362,
+      "sha1": "694200aeeb05f4545227dfad938292025eb6d182"
+    },
+    {
+      "path": "actions/delete_sticker.js",
+      "size": 7896,
+      "sha1": "6a3df804ee4badfe55947a7e7f19bc7fd343b1e2"
+    },
+    {
+      "path": "actions/delete_webhook.js",
+      "size": 6455,
+      "sha1": "60242a63c44643b191b9762b89cbfa33538a3dd3"
+    },
+    {
+      "path": "actions/disable_buttons_select.js",
+      "size": 11153,
+      "sha1": "00a51816bcbd8b8692ac1879b286434c76a99d95"
+    },
+    {
+      "path": "actions/disable_command.js",
+      "size": 9129,
+      "sha1": "c8b7a437e420f0cd7e215a386677273ceefbe37c"
+    },
+    {
+      "path": "actions/download_file.js",
+      "size": 7910,
+      "sha1": "9f834e31e2ec823c7f985e5f570969ee1d26ae66"
+    },
+    {
+      "path": "actions/edit_automod_rule.js",
+      "size": 11906,
+      "sha1": "aa5ee741c4318e64455c4984e6d6ebb552802666"
+    },
+    {
+      "path": "actions/edit_button.js",
+      "size": 15445,
+      "sha1": "6084241d5f44fa7ffbafd629ca2cef3ae1f1ab38"
+    },
+    {
+      "path": "actions/edit_category.js",
+      "size": 7228,
+      "sha1": "e2ed16ed5c5fe479bd637cfd63b0f024eddf7ef0"
+    },
+    {
+      "path": "actions/edit_channel.js",
+      "size": 24930,
+      "sha1": "1bdee50256ea18770214cbf642ce5e88f5377fe7"
+    },
+    {
+      "path": "actions/edit_giveaway.js",
+      "size": 8827,
+      "sha1": "6b47bcef35b916baaf0e6b7b648da420ee082749"
+    },
+    {
+      "path": "actions/edit_item_from_list.js",
+      "size": 6815,
+      "sha1": "999525848a1f8ae438fb7746fb10b76228f56f3f"
+    },
+    {
+      "path": "actions/edit_role.js",
+      "size": 8277,
+      "sha1": "9f71b071aaa6178f408b98bbc89ec3aeff84aef9"
+    },
+    {
+      "path": "actions/edit_scheduled_event.js",
+      "size": 7933,
+      "sha1": "7aee8681b8f726444f36c088c3cc6a91bfeaca30"
+    },
+    {
+      "path": "actions/edit_string_select_options.js",
+      "size": 13707,
+      "sha1": "af5a350dbebf36f72d1962d9e8e9f863b58aa51b"
+    },
+    {
+      "path": "actions/edit_voice_channel.js",
+      "size": 16361,
+      "sha1": "42e2bce4cb1b9fe7857608650526a326174f6b8b"
+    },
+    {
+      "path": "actions/edit_webhook.js",
+      "size": 6982,
+      "sha1": "baf782d96c332cedaf251bd0cc47b436f5c7e936"
+    },
+    {
+      "path": "actions/end_action_sequence.js",
+      "size": 5842,
+      "sha1": "03676d5e28c68d61cc87dd703109067ec6362a2a"
+    },
+    {
+      "path": "actions/end_giveaway.js",
+      "size": 4152,
+      "sha1": "8cc125b21d30e5209aa0aa4f03843573b7be99a5"
+    },
+    {
+      "path": "actions/end_poll.js",
+      "size": 3004,
+      "sha1": "0857c80c22466f959c4fe628c0f3d521c14fbdb8"
+    },
+    {
+      "path": "actions/fetch_member.js",
+      "size": 2818,
+      "sha1": "cfe31f0863076b141d6538a1bed0cc1e6091996b"
+    },
+    {
+      "path": "actions/fetch_user.js",
+      "size": 2524,
+      "sha1": "d17c39fd9c834c0765801fea5ebdfa646f24cc8d"
+    },
+    {
+      "path": "actions/file_control.js",
+      "size": 11751,
+      "sha1": "1adb3641ea007941c8e61b69a09107ab002c7c00"
+    },
+    {
+      "path": "actions/find_category.js",
+      "size": 9799,
+      "sha1": "31d2d842b0d1ef4fce4922c220a506ff8cd980f9"
+    },
+    {
+      "path": "actions/find_channel.js",
+      "size": 9244,
+      "sha1": "6b83a141c2ef1bcca1887dd91ac9bea894b70059"
+    },
+    {
+      "path": "actions/find_custom_emoji.js",
+      "size": 8637,
+      "sha1": "29efd7a70d6be198e39e25ccea98265d95b88738"
+    },
+    {
+      "path": "actions/find_giveaway.js",
+      "size": 4809,
+      "sha1": "223f05f9e0699daa09dd87e9940d220402ecad43"
+    },
+    {
+      "path": "actions/find_invite.js",
+      "size": 7243,
+      "sha1": "cf9c8db8a6824bdbd19c0eb55fad37ab07075dea"
+    },
+    {
+      "path": "actions/find_item_in_list.js",
+      "size": 7823,
+      "sha1": "68bc7999f9d287f8f3671b598677fa42cfe4b117"
+    },
+    {
+      "path": "actions/find_member.js",
+      "size": 10283,
+      "sha1": "10c2b8378c4ba3dae1d42c9727522c792ca0e728"
+    },
+    {
+      "path": "actions/find_message.js",
+      "size": 8829,
+      "sha1": "9bbb9f98f64ce027b4afa1b8078dfa88bd737792"
+    },
+    {
+      "path": "actions/find_reaction.js",
+      "size": 8118,
+      "sha1": "329f2e4436ecd294d3b42978edac1a5650ff6b32"
+    },
+    {
+      "path": "actions/find_role.js",
+      "size": 8283,
+      "sha1": "944907114a9a97e5fa695a73be3a31d10fed8237"
+    },
+    {
+      "path": "actions/find_server.js",
+      "size": 9072,
+      "sha1": "1cab94227dcf5ee76d0e3565229d64a042b24a39"
+    },
+    {
+      "path": "actions/find_text.js",
+      "size": 8334,
+      "sha1": "d8c9da3c27aaa51671e81dcf65c7c5dc2845c3f7"
+    },
+    {
+      "path": "actions/find_webhook.js",
+      "size": 7611,
+      "sha1": "a7c3b5e4005c6985abd705b2ff7340100a09d1d5"
+    },
+    {
+      "path": "actions/forward_message.js",
+      "size": 3453,
+      "sha1": "9bb0b3c725062d99d6fd5b0040e8f5ac916c71f9"
+    },
+    {
+      "path": "actions/generate_random_hex.js",
+      "size": 6948,
+      "sha1": "b7b7c4e6daf456d3c9d6c8df0b8c7d893fcbdc6f"
+    },
+    {
+      "path": "actions/generate_random_number.js",
+      "size": 7609,
+      "sha1": "dee0a4a0718852cd9558a7e1a8e942f8b49c7a35"
+    },
+    {
+      "path": "actions/generate_random_word.js",
+      "size": 8269,
+      "sha1": "80db8a9d301131836f98db83e547e71f01141cb8"
+    },
+    {
+      "path": "actions/get_color.js",
+      "size": 7165,
+      "sha1": "9db3c0ab7ae5ae898578e0abdfe63f4de686e7c9"
+    },
+    {
+      "path": "actions/get_item_from_list.js",
+      "size": 9293,
+      "sha1": "88530c2dc17aaeacca8f513af661264980dc40cf"
+    },
+    {
+      "path": "actions/get_list_length.js",
+      "size": 7372,
+      "sha1": "9f8fc5d931289400618f2168d628bbd973e6dd80"
+    },
+    {
+      "path": "actions/go_to_anchor.js",
+      "size": 6100,
+      "sha1": "5177492b89c503bdcd509e7e02307acb6bd71ed3"
+    },
+    {
+      "path": "actions/join_giveaway.js",
+      "size": 4861,
+      "sha1": "c777d2c79ab4a335cea04b612673a2f3f8ed50de"
+    },
+    {
+      "path": "actions/jump_to_action.js",
+      "size": 6334,
+      "sha1": "c5e1fc4524f01d6ba55a01a803d0a3f88ce4886e"
+    },
+    {
+      "path": "actions/jump_to_anchor.js",
+      "size": 7925,
+      "sha1": "5f71f1e6d524dbfad0adbc12ee5adaed5853abd2"
+    },
+    {
+      "path": "actions/kick_member.js",
+      "size": 7366,
+      "sha1": "e6fb7b2d6c84ebb248330901bedcccbac8d6f3b2"
+    },
+    {
+      "path": "actions/leave_giveaway.js",
+      "size": 4604,
+      "sha1": "f76d5fde5432341c72e1585e65fbfc9053335833"
+    },
+    {
+      "path": "actions/leave_server.js",
+      "size": 6346,
+      "sha1": "ddafdca3e472ec25ee8df5898c34f410aa6bf4af"
+    },
+    {
+      "path": "actions/loop_through_all_servers.js",
+      "size": 8081,
+      "sha1": "8b1671ab9b632ab03fd4ab397b01c70cc8c152ee"
+    },
+    {
+      "path": "actions/loop_through_folder.js",
+      "size": 7292,
+      "sha1": "ce0133fa9cd23b18b9ebf10f50e6a2cdbcc7e016"
+    },
+    {
+      "path": "actions/loop_through_list.js",
+      "size": 10358,
+      "sha1": "5d226ab21d358f6056850e05952547f5271cdbb8"
+    },
+    {
+      "path": "actions/loop_through_numbers.js",
+      "size": 10867,
+      "sha1": "6a7f548c7789e5eb341d6d48f1ed20e74dd8a903"
+    },
+    {
+      "path": "actions/merge_lists.js",
+      "size": 7531,
+      "sha1": "c972cd593a395ee00b31abf228b42db7c8dc014b"
+    },
+    {
+      "path": "actions/move_member_to_voice_channel.js",
+      "size": 7753,
+      "sha1": "5d5c771735b27c071162aeb0f90c3ef061161cbc"
+    },
+    {
+      "path": "actions/multi_check_variable.js",
+      "size": 16504,
+      "sha1": "01f4dbb2ed4ed6c3c26d292c8e7fb22e235069fa"
+    },
+    {
+      "path": "actions/parse_from_stored_json.js",
+      "size": 9563,
+      "sha1": "65ad67844c07f854e2540c89572cd26dee338ed3"
+    },
+    {
+      "path": "actions/pause_giveaway.js",
+      "size": 3806,
+      "sha1": "2d667113d2e762d991ae615390a22e0abfba6ddf"
+    },
+    {
+      "path": "actions/pin_message.js",
+      "size": 6342,
+      "sha1": "d5fe0d04ac2ca75290d9c2872da5410e49d897e8"
+    },
+    {
+      "path": "actions/random_action_container.js",
+      "size": 9297,
+      "sha1": "07de04acc480093d28128292fd4eccba063253c0"
+    },
+    {
+      "path": "actions/randomize_letters.js",
+      "size": 8975,
+      "sha1": "0302429afe656f986f45af3d352c2a94eabb7c9e"
+    },
+    {
+      "path": "actions/read_file.js",
+      "size": 7210,
+      "sha1": "075d3391180f02cd920eea266f275d2b2a976e44"
+    },
+    {
+      "path": "actions/reconnect_bot.js",
+      "size": 6242,
+      "sha1": "17b4a3318617c50e322a1358ebd3b7f48d6a53f4"
+    },
+    {
+      "path": "actions/reload_commands.js",
+      "size": 6376,
+      "sha1": "a121528cd239750d2ef67e651ec45247d81800de"
+    },
+    {
+      "path": "actions/remove_buttons_select.js",
+      "size": 10718,
+      "sha1": "91e94b60d6d2e2667283a3a255f8a07ce3f3c8d0"
+    },
+    {
+      "path": "actions/remove_item_from_list.js",
+      "size": 8984,
+      "sha1": "5cd38d92f18ee469e087672f0ff1fefcc95ba075"
+    },
+    {
+      "path": "actions/remove_member_from_thread.js",
+      "size": 6749,
+      "sha1": "e70a48d0ea381c516ac499f1e69e088a81bf2cc4"
+    },
+    {
+      "path": "actions/remove_member_role.js",
+      "size": 7127,
+      "sha1": "8f199b2a05c7220b52e2e82bdce626a65d9e9c62"
+    },
+    {
+      "path": "actions/remove_member_timeout.js",
+      "size": 7466,
+      "sha1": "9a4015262b5f7bfa7ad58555a18639f33641c494"
+    },
+    {
+      "path": "actions/remove_reaction.js",
+      "size": 10613,
+      "sha1": "585ede3d88809969ac89b85ad469e72fcddb38f8"
+    },
+    {
+      "path": "actions/repeat_text.js",
+      "size": 6837,
+      "sha1": "5c381da722d02fd1432491d433b8d4ba3df9833d"
+    },
+    {
+      "path": "actions/replace_text.js",
+      "size": 8393,
+      "sha1": "bde2da1f395c3f24bb0e087770689aec2f61521d"
+    },
+    {
+      "path": "actions/reroll_giveaway.js",
+      "size": 4461,
+      "sha1": "f27b5d3f18d79348d5439c1446a3ad4596f4441b"
+    },
+    {
+      "path": "actions/reset_member_nickname.js",
+      "size": 7450,
+      "sha1": "d8ddec5c1d64c2283deab43c9ab96810b46c53a2"
+    },
+    {
+      "path": "actions/reset_server_afk_channel.js",
+      "size": 6326,
+      "sha1": "84bd62a4a7379550983f3c136108bc875d44ec46"
+    },
+    {
+      "path": "actions/reset_server_public_updates_channel.js",
+      "size": 6438,
+      "sha1": "5bf2d1ee45cdd09ffff042cf2540deb715e8a55b"
+    },
+    {
+      "path": "actions/reset_server_rules_channel.js",
+      "size": 6356,
+      "sha1": "9e97ccb195373a76b8d668506ed1adcd4738473a"
+    },
+    {
+      "path": "actions/reset_server_system_channel.js",
+      "size": 6360,
+      "sha1": "6572a9c8c14ed69284d15acca9429a8d0b8e57e2"
+    },
+    {
+      "path": "actions/restart_bot.js",
+      "size": 6522,
+      "sha1": "13e8a63987e14a947857012d4e39f1e79231061c"
+    },
+    {
+      "path": "actions/revise_text.js",
+      "size": 7281,
+      "sha1": "310327ab449a2ce0681f6941f57644d18f1abd4a"
+    },
+    {
+      "path": "actions/run_action_sequence_once.js",
+      "size": 7061,
+      "sha1": "b7c6f5ab524c7eecce2eb5274bbca2ebbd2d90ec"
+    },
+    {
+      "path": "actions/run_command_in_console.js",
+      "size": 7478,
+      "sha1": "2bbc4ea0a9b9ad023d8e4b0e4c6f36b7f2d23b69"
+    },
+    {
+      "path": "actions/run_script.js",
+      "size": 7909,
+      "sha1": "01a096c2adbfbd45ee27d024c8a28bef65f06d48"
+    },
+    {
+      "path": "actions/save_variable.js",
+      "size": 6925,
+      "sha1": "c8de92adffe2cf2d679b5856f8299c932930bd83"
+    },
+    {
+      "path": "actions/send_components_v2.js",
+      "size": 123563,
+      "sha1": "439358d6f94e08f634db7e11468d6be10e450f7e"
+    },
+    {
+      "path": "actions/send_giveaway_message.js",
+      "size": 31639,
+      "sha1": "8c7480d14e312bbeaa275d2c3af6efb076b1b087"
+    },
+    {
+      "path": "actions/send_json_to_webapi.js",
+      "size": 12131,
+      "sha1": "ce03d7b4b015261ef1576d3744271de88e27a10a"
+    },
+    {
+      "path": "actions/send_message_to_console.js",
+      "size": 7393,
+      "sha1": "cadadace20c5672871f31bc972fa22fadc726076"
+    },
+    {
+      "path": "actions/send_message.js",
+      "size": 77916,
+      "sha1": "2f7d05b7a97b145b12112ff2e8acdd12f58cf44f"
+    },
+    {
+      "path": "actions/send_voice_message.js",
+      "size": 10497,
+      "sha1": "4705f987383b5537ec2bbeb6b4571febe33d56ba"
+    },
+    {
+      "path": "actions/send_webhook_message.js",
+      "size": 6836,
+      "sha1": "bdaec29c9091d269f82a52625d62cea4985d9455"
+    },
+    {
+      "path": "actions/server_ban_list.js",
+      "size": 7840,
+      "sha1": "ff437bdf213c6794430503e7e616ece3b5324a58"
+    },
+    {
+      "path": "actions/set_bot_activity.js",
+      "size": 9603,
+      "sha1": "cc0bd2cd76d358131fcda71a6b757e6abf0508c1"
+    },
+    {
+      "path": "actions/set_bot_afk.js",
+      "size": 6377,
+      "sha1": "b469b336e4eb4cacf438451b257e74d2f868fe20"
+    },
+    {
+      "path": "actions/set_bot_avatar.js",
+      "size": 6325,
+      "sha1": "60d8f90725f9203fa9811c35b1dbe4601697b4cc"
+    },
+    {
+      "path": "actions/set_bot_banner.js",
+      "size": 6325,
+      "sha1": "84d26cb2b5c4e642a2fd421dbf5f99534f3261a7"
+    },
+    {
+      "path": "actions/set_bot_nickname.js",
+      "size": 6645,
+      "sha1": "2f5430134230fa8433bdbbc547fbebc65f24f8b6"
+    },
+    {
+      "path": "actions/set_bot_presence.js",
+      "size": 10441,
+      "sha1": "7b4f50c2cd6a391fd5a0b1acac1d68b0cb863fd5"
+    },
+    {
+      "path": "actions/set_bot_status.js",
+      "size": 6772,
+      "sha1": "0471dca791b54ab692b5d3cc897aca12ffc04bd5"
+    },
+    {
+      "path": "actions/set_bot_username.js",
+      "size": 6296,
+      "sha1": "9bd1266c768769648d3affd14ab04f5f28d2b5f3"
+    },
+    {
+      "path": "actions/set_channel_category.js",
+      "size": 7667,
+      "sha1": "bfd412b1e226a2adc57ee76181d4bb686c1932d2"
+    },
+    {
+      "path": "actions/set_channel_permissions.js",
+      "size": 7831,
+      "sha1": "429fb0868e2486bb365414e6957e357951755147"
+    },
+    {
+      "path": "actions/set_channel_restriction.js",
+      "size": 7348,
+      "sha1": "4518fe10c995cf6f304011a77dd4a51fefed9a26"
+    },
+    {
+      "path": "actions/set_channel_status.js",
+      "size": 3081,
+      "sha1": "36b787e9572ebd680cde724f9aba4f512bb983f3"
+    },
+    {
+      "path": "actions/set_member_channel_permissions.js",
+      "size": 8171,
+      "sha1": "06606bf70e44cdefbe20d30d0718983f19555543"
+    },
+    {
+      "path": "actions/set_member_deafen.js",
+      "size": 7625,
+      "sha1": "5a8c9e7a801b4c367f6c1bc8e28fc97fb809dfe5"
+    },
+    {
+      "path": "actions/set_member_mute.js",
+      "size": 7595,
+      "sha1": "7f541f3218907cd2000511924f4e22dd1b8086d4"
+    },
+    {
+      "path": "actions/set_member_nickname.js",
+      "size": 7666,
+      "sha1": "82511d145a9ca9cf10355e40441f35b4fb36a858"
+    },
+    {
+      "path": "actions/set_member_restriction.js",
+      "size": 7178,
+      "sha1": "ddeeb7e3dc0a292ce3bb94cdfe7f20ba8437279b"
+    },
+    {
+      "path": "actions/set_role_channel_permissions.js",
+      "size": 8124,
+      "sha1": "7909f01754e98158718bf647064cf702fedca9f5"
+    },
+    {
+      "path": "actions/set_role_permissions.js",
+      "size": 7793,
+      "sha1": "4ece2ad0b274d07b137094f952030070f20edb52"
+    },
+    {
+      "path": "actions/set_role_restriction.js",
+      "size": 7070,
+      "sha1": "3bcf27c07327516f3b6fc838075cc583c716fbf8"
+    },
+    {
+      "path": "actions/set_server_afk_channel.js",
+      "size": 6663,
+      "sha1": "f17f2c0b7f56e9c4238fc4995879e34d6f25d593"
+    },
+    {
+      "path": "actions/set_server_afk_timeout.js",
+      "size": 7368,
+      "sha1": "bbfc1681ef877168f08ff1d69d247708fca75f02"
+    },
+    {
+      "path": "actions/set_server_banner.js",
+      "size": 6316,
+      "sha1": "eb8c61b5e8b6be16a0d586ec336f847e21dbd53b"
+    },
+    {
+      "path": "actions/set_server_icon.js",
+      "size": 6296,
+      "sha1": "119c31bbc2396c7e9e52faada8f5ea00e1dc21b2"
+    },
+    {
+      "path": "actions/set_server_name.js",
+      "size": 6503,
+      "sha1": "220b9db4344cc17ec94bb083763c2ba1375e65e0"
+    },
+    {
+      "path": "actions/set_server_public_updates_channel.js",
+      "size": 6722,
+      "sha1": "862ca9ab9411115c86d86430d86a1a310dea342f"
+    },
+    {
+      "path": "actions/set_server_restriction.js",
+      "size": 7178,
+      "sha1": "a3da2c78a6044f09113cada9b0488d3cd9164b7e"
+    },
+    {
+      "path": "actions/set_server_rules_channel.js",
+      "size": 6649,
+      "sha1": "8363d4ced6b9b5b6a37709383d09dac7f3f37b3b"
+    },
+    {
+      "path": "actions/set_server_system_channel.js",
+      "size": 6653,
+      "sha1": "c283181d6c9d1592d7e58fee73c5b35ea60fe6be"
+    },
+    {
+      "path": "actions/set_server_verification.js",
+      "size": 7431,
+      "sha1": "2fb4c982c1aab1d7b9f76473058f72f5b8b654ba"
+    },
+    {
+      "path": "actions/set_slowmode.js",
+      "size": 7366,
+      "sha1": "cf5c6ad9277b202588d1fc18b63285daec8e484c"
+    },
+    {
+      "path": "actions/set_time_restriction.js",
+      "size": 14267,
+      "sha1": "4870bb1dffe008ab2f49329495d95106f6fb7e6a"
+    },
+    {
+      "path": "actions/show_modal.js",
+      "size": 31073,
+      "sha1": "3c144d5bdebf0ddcb45c4ee6662c3e51274df986"
+    },
+    {
+      "path": "actions/skip_actions.js",
+      "size": 6290,
+      "sha1": "8e374dfefb53f12641b239c695f319ad54c872e6"
+    },
+    {
+      "path": "actions/slice_text.js",
+      "size": 8004,
+      "sha1": "9bbebfdaa9d97832e3879b9fd87e2ff97d74025f"
+    },
+    {
+      "path": "actions/split_text.js",
+      "size": 7361,
+      "sha1": "6e5e527252fc6582036d0d82497c303271255034"
+    },
+    {
+      "path": "actions/start_thinking.js",
+      "size": 6878,
+      "sha1": "d9b46559f1f8076117b1bf5c2c95978904630744"
+    },
+    {
+      "path": "actions/start_typing.js",
+      "size": 6363,
+      "sha1": "340884875a7b802bcac44afb9aa27d32bf46e53b"
+    },
+    {
+      "path": "actions/start_voice_activity.js",
+      "size": 6887,
+      "sha1": "d95aebea053a9d453e71ffbada4cbe37f9426c35"
+    },
+    {
+      "path": "actions/stop_bot.js",
+      "size": 6113,
+      "sha1": "70c519f54579fbe8f1b5af49cc51784974307e90"
+    },
+    {
+      "path": "actions/store_bot_as_member.js",
+      "size": 7620,
+      "sha1": "c974e734466bb588f3a8c31526e1ca83e6e2fbb1"
+    },
+    {
+      "path": "actions/store_bot_client_info.js",
+      "size": 19680,
+      "sha1": "1ebd6c1e624c7498ca497e7a4ab1a1c80d2e885b"
+    },
+    {
+      "path": "actions/store_channel_data.js",
+      "size": 8065,
+      "sha1": "dc8493200c840a9f65b81ac09111856517431265"
+    },
+    {
+      "path": "actions/store_channel_info.js",
+      "size": 19738,
+      "sha1": "26d07fdc42b3b96bd7a41f30513df5073662e337"
+    },
+    {
+      "path": "actions/store_command_info.js",
+      "size": 11604,
+      "sha1": "649a7be68154d30366bdb25f8e520b678ab99e8a"
+    },
+    {
+      "path": "actions/store_command_params.js",
+      "size": 14806,
+      "sha1": "86c0b8973198414bac3c91b22371d207271ae372"
+    },
+    {
+      "path": "actions/store_console_input_parts.js",
+      "size": 7922,
+      "sha1": "bf600efedadb0f38b9c8ecf4e4a06ebb4b6bb06a"
+    },
+    {
+      "path": "actions/store_data_list.js",
+      "size": 18353,
+      "sha1": "2f32e8ab9f88edcb7137ff6d0d1cb78469a718ee"
+    },
+    {
+      "path": "actions/store_database_data.js",
+      "size": 11681,
+      "sha1": "4bdbd2d7f246b67ca39838eba571f96db1d21685"
+    },
+    {
+      "path": "actions/store_file_info.js",
+      "size": 9423,
+      "sha1": "f9bc337374d128b8faec80eae3ad7c059a45a444"
+    },
+    {
+      "path": "actions/store_forward_info.js",
+      "size": 4505,
+      "sha1": "9ac7b14dfc17df7f337fc0c66e101a6c9c2ddcc1"
+    },
+    {
+      "path": "actions/store_giveaway_info.js",
+      "size": 8189,
+      "sha1": "3ff0b2a1840a6ba92aed8b8d1551e22023ce9c01"
+    },
+    {
+      "path": "actions/store_global_data.js",
+      "size": 7775,
+      "sha1": "05608dffdbd1b73c5b27d5b005454f59b39b5bf8"
+    },
+    {
+      "path": "actions/store_html_from_webpage.js",
+      "size": 7327,
+      "sha1": "f6b5b25d198fa450be59b455f084985978b96d6b"
+    },
+    {
+      "path": "actions/store_invite_info.js",
+      "size": 4402,
+      "sha1": "5419bdcee9d9d74755a3ab7e5204fa48de8b7e58"
+    },
+    {
+      "path": "actions/store_json_from_webapi.js",
+      "size": 10327,
+      "sha1": "af1a7084fb3d7067c115c37d583a0f45b73fa94d"
+    },
+    {
+      "path": "actions/store_member_data.js",
+      "size": 8051,
+      "sha1": "b72570eeaacae1769dd3cfc039563468ce27cabb"
+    },
+    {
+      "path": "actions/store_member_info.js",
+      "size": 22091,
+      "sha1": "d7bd391d79267e091178e079057812e57ba1d47a"
+    },
+    {
+      "path": "actions/store_message_data.js",
+      "size": 8065,
+      "sha1": "b51e9d1680ff88f2204f6a94df5fa09fb9e66f75"
+    },
+    {
+      "path": "actions/store_message_info.js",
+      "size": 13757,
+      "sha1": "738776da9f33861a435400422aaa562e5700a27d"
+    },
+    {
+      "path": "actions/store_object_info.js",
+      "size": 8110,
+      "sha1": "11d2958410b94ba020b6e0e56a6f826365a92b08"
+    },
+    {
+      "path": "actions/store_permissions_list.js",
+      "size": 15097,
+      "sha1": "6a49a9f3adf9fc2b411acc078e8b28c5475c241d"
+    },
+    {
+      "path": "actions/store_poll_info.js",
+      "size": 4431,
+      "sha1": "9d9686b926ff532028ef8f5d3adec0ec4fd0e716"
+    },
+    {
+      "path": "actions/store_reaction_info.js",
+      "size": 11922,
+      "sha1": "f052d6c479f94f978cce38f7b5da8b74990f7b86"
+    },
+    {
+      "path": "actions/store_role_info.js",
+      "size": 9075,
+      "sha1": "fbc5b9de36af783dd3b06ea0ce73c07ec9ffea53"
+    },
+    {
+      "path": "actions/store_server_data.js",
+      "size": 8051,
+      "sha1": "0a2574b07ad9732b775bf2231aba857252b4343d"
+    },
+    {
+      "path": "actions/store_server_info.js",
+      "size": 22873,
+      "sha1": "af5b61ac36b2f9932ff798cd4d16908f496bf6df"
+    },
+    {
+      "path": "actions/store_time_info.js",
+      "size": 10306,
+      "sha1": "66eb34e3541ceddd5817520c4079db6d6c23485b"
+    },
+    {
+      "path": "actions/store_voice_message_info.js",
+      "size": 4152,
+      "sha1": "b079c6d3f704d3fd5d8b8c398a2a307fec0c0411"
+    },
+    {
+      "path": "actions/store_webhook_info.js",
+      "size": 9589,
+      "sha1": "4eacee054e2f2a17a06d555dd3f063ee4b0f97d4"
+    },
+    {
+      "path": "actions/stringify.js",
+      "size": 3785,
+      "sha1": "8b967a2fd55d3ee220e1bc0a466ee5a7c6987f38"
+    },
+    {
+      "path": "actions/sync_channel_permissions.js",
+      "size": 6507,
+      "sha1": "2e622dcc06eb4bb275874868bdc1dedc4e746183"
+    },
+    {
+      "path": "actions/timeout_member.js",
+      "size": 7782,
+      "sha1": "a581ba1fdba715829114423b351407f61cbb3668"
+    },
+    {
+      "path": "actions/transfer_variable.js",
+      "size": 7045,
+      "sha1": "6100b9aa59269b30962e3d49877275ce6cde443b"
+    },
+    {
+      "path": "actions/transform_list.js",
+      "size": 8325,
+      "sha1": "94ea456812736beebee11a56630079d51cf338b6"
+    },
+    {
+      "path": "actions/unban_member.js",
+      "size": 7352,
+      "sha1": "39635b1c66d50a0763004143d4edd8c829500dbc"
+    },
+    {
+      "path": "actions/unpause_giveaway.js",
+      "size": 3502,
+      "sha1": "815cd4a7a8937b9f7dc0b0bca0728f4468c61bd2"
+    },
+    {
+      "path": "actions/unpin_message.js",
+      "size": 6352,
+      "sha1": "806612ae3aa74947da523cde7ffa9460f99af97d"
+    },
+    {
+      "path": "actions/variable_pattern.js",
+      "size": 10847,
+      "sha1": "3d0372722a51594c359c708b88dbd7871a438ee9"
+    },
+    {
+      "path": "actions/wait.js",
+      "size": 7177,
+      "sha1": "f777773b05e421f8155e15c0847b9b9e1aa8bc0f"
+    },
+    {
+      "path": "events/auto_moderation_execution_EVT.js",
+      "size": 1460,
+      "sha1": "fa15f649b691c8671cf38906a9f3e5e788b3889c"
+    },
+    {
+      "path": "events/command_execute_EVT.js",
+      "size": 1707,
+      "sha1": "420af5216237091987eeb1fa80d25875705c5357"
+    },
+    {
+      "path": "events/cron_scheduler_EVT.js",
+      "size": 3783,
+      "sha1": "83132c333ad3d8e70446c9096b1095045b5d6d0b"
+    },
+    {
+      "path": "events/delete_bulk_messages_EVT.js",
+      "size": 1735,
+      "sha1": "13d83fe19679bc1474c304cef11ce76f18ff5136"
+    },
+    {
+      "path": "events/entitlement_create_EVT.js",
+      "size": 1379,
+      "sha1": "9798aa86a116ebd06674efd3f6bb7e18034680f4"
+    },
+    {
+      "path": "events/file_watcher_EVT.js",
+      "size": 2721,
+      "sha1": "6a6c9a3102b690edc503e782112d109a64e70406"
+    },
+    {
+      "path": "events/giveaway_deleted_EVT.js",
+      "size": 751,
+      "sha1": "d82f0e4f7db1c2b6447452a307a86fcd6c1bd8c6"
+    },
+    {
+      "path": "events/giveaway_ended_EVT.js",
+      "size": 787,
+      "sha1": "7dc46b0dae043602dde3bc15ce2f8cf964db51a3"
+    },
+    {
+      "path": "events/giveaway_join_denied_EVT.js",
+      "size": 784,
+      "sha1": "0796a689941a4bbe1a43f0fcf54a0dda9d355ffe"
+    },
+    {
+      "path": "events/giveaway_joined_EVT.js",
+      "size": 775,
+      "sha1": "50fd38298bbf8b4e2a3a7a0841de818148661103"
+    },
+    {
+      "path": "events/giveaway_last_chance_EVT.js",
+      "size": 756,
+      "sha1": "e1d9c25fdc91b7c6df2930835b2e90a78d47267d"
+    },
+    {
+      "path": "events/giveaway_left_EVT.js",
+      "size": 736,
+      "sha1": "4817b57d953dd8e5e60301d5304287ad6ec4f8ff"
+    },
+    {
+      "path": "events/giveaway_paused_EVT.js",
+      "size": 746,
+      "sha1": "2f4480604b1bcaeab4b67e57b7a066603c0c796f"
+    },
+    {
+      "path": "events/giveaway_reroll_EVT.js",
+      "size": 746,
+      "sha1": "b86423cb1f9508ab1c1c4ef8250821d3414e79ec"
+    },
+    {
+      "path": "events/giveaway_unpaused_EVT.js",
+      "size": 750,
+      "sha1": "6e9ec24c9ee07468d0cd37d9d1075774210c7d54"
+    },
+    {
+      "path": "events/guild_audit_log_entry_create_EVT.js",
+      "size": 1286,
+      "sha1": "c95206b3517425172e6f2dbe7ab883e7a79edf96"
+    },
+    {
+      "path": "events/guild_scheduled_event_create_EVT.js",
+      "size": 1787,
+      "sha1": "bd66221e8f299373af62790101d38a8183606aae"
+    },
+    {
+      "path": "events/guild_scheduled_event_delete_EVT.js",
+      "size": 1787,
+      "sha1": "59c0ab057374b30f2de4c206840208a229aeff36"
+    },
+    {
+      "path": "events/guild_scheduled_event_update_EVT.js",
+      "size": 1826,
+      "sha1": "cf49e212a34979fec260faf385b84881ee593b71"
+    },
+    {
+      "path": "events/guild_scheduled_event_user_add_EVT.js",
+      "size": 1816,
+      "sha1": "81698cd65e8348f15056d9000020f63068dcfa56"
+    },
+    {
+      "path": "events/guild_scheduled_event_user_remove_EVT.js",
+      "size": 1844,
+      "sha1": "4bb8f1bdcd8af5d16299004d2b14b7624b69220b"
+    },
+    {
+      "path": "events/interaction_create_EVT.js",
+      "size": 1681,
+      "sha1": "e074146902870d420224261c7f4d873595e5800c"
+    },
+    {
+      "path": "events/member_boosted_server.js",
+      "size": 1651,
+      "sha1": "9f84ad2f18b55df43f3d6d43349c7f4bf7a30a1c"
+    },
+    {
+      "path": "events/member_join_voice_channel_EVT.js",
+      "size": 1916,
+      "sha1": "b3e9b5a5f7b48fb4047cb0467ee0974978145e99"
+    },
+    {
+      "path": "events/member_leave_voice_channel_EVT.js",
+      "size": 1905,
+      "sha1": "2384824c428375df787cb24cbbc9d805cb932347"
+    },
+    {
+      "path": "events/member_move_voice_channel_EVT.js",
+      "size": 2573,
+      "sha1": "05c528dd980c54d7ba2f488314e12f8122220176"
+    },
+    {
+      "path": "events/member_start_streaming_EVT.js",
+      "size": 1845,
+      "sha1": "de87530eb04e785ff00824f89e7ec5dcdb4491d9"
+    },
+    {
+      "path": "events/member_stop_streaming_EVT.js",
+      "size": 1875,
+      "sha1": "fa23b45456fe98c1c74676bfbc598bace8a1a01b"
+    },
+    {
+      "path": "events/member_timeout_EVT.js",
+      "size": 1384,
+      "sha1": "c58da3708ea15ee3784c558da16c5d86ade91747"
+    },
+    {
+      "path": "events/member_unboosted_EVT.js",
+      "size": 1280,
+      "sha1": "b8e194d60d7d148a9ab5b24b7ad45c441fe5e837"
+    },
+    {
+      "path": "events/member_untimeout_EVT.js",
+      "size": 1341,
+      "sha1": "87f90786e47a75ca9e41751809b378afe259b97a"
+    },
+    {
+      "path": "events/message_deleted_EVT.js",
+      "size": 1192,
+      "sha1": "4279e137d5e4d8bdeaee2b01f24681e781923779"
+    },
+    {
+      "path": "events/message_forwarded_EVT.js",
+      "size": 1591,
+      "sha1": "d2a3c1dccc9992562a2ad2b22a313b3ea19fc1b4"
+    },
+    {
+      "path": "events/message_reaction_added_EVT.js",
+      "size": 2627,
+      "sha1": "3688e40f4126445cbd04dca16a0ac000df47b0e6"
+    },
+    {
+      "path": "events/message_reaction_removed_EVT.js",
+      "size": 2648,
+      "sha1": "45acb5a5c60412c4fc8007feda733dfd3b57ad7a"
+    },
+    {
+      "path": "events/message_updated_EVT.js",
+      "size": 1276,
+      "sha1": "4d85da7646f684aed030ae22543cf22bc2af3be7"
+    },
+    {
+      "path": "events/on_member_nickname_changed_EVT.js",
+      "size": 1792,
+      "sha1": "92719b2fdf1cadf23a93c51c16b3df11ceb202d5"
+    },
+    {
+      "path": "events/on_member_role_add_EVT.js",
+      "size": 1919,
+      "sha1": "d9a35313e0775cf5f62a312088edb335bf37dfc6"
+    },
+    {
+      "path": "events/on_member_role_removed_EVT.js",
+      "size": 1941,
+      "sha1": "7db64ea6f0839c92d53e3b1b5dbced318565f64b"
+    },
+    {
+      "path": "events/poll_vote_add_EVT.js",
+      "size": 1314,
+      "sha1": "a5622d78784d6162ea8ce5979409b00c7d8e7a59"
+    },
+    {
+      "path": "events/poll_vote_remove_EVT.js",
+      "size": 1341,
+      "sha1": "34b3b24f0ff9810a57e129c304276561b7e357bc"
+    },
+    {
+      "path": "events/thread_create_EVT.js",
+      "size": 1145,
+      "sha1": "d6e5a98b395573f99a7936ec2d1568eb3ea919bd"
+    },
+    {
+      "path": "events/thread_delete_EVT.js",
+      "size": 1145,
+      "sha1": "75700ce8c2221e70da32c9c751f527fb0d6c9ece"
+    },
+    {
+      "path": "events/thread_update_EVT.js",
+      "size": 1195,
+      "sha1": "53cb057384de5bd148317065717633964f9bdab7"
+    },
+    {
+      "path": "events/voice_message_received_EVT.js",
+      "size": 1534,
+      "sha1": "f655d1e7e309aa2416e33939f2119f7c68501570"
+    },
+    {
+      "path": "extensions/bot_intents.js",
+      "size": 10716,
+      "sha1": "9c9184e8055575327a6f21c732141b52f4751259"
+    },
+    {
+      "path": "extensions/bot_partials.js",
+      "size": 8775,
+      "sha1": "79c5d8b1664ecd7ee6181642d4a93eb1b2166193"
+    },
+    {
+      "path": "extensions/bot_presence.js",
+      "size": 11783,
+      "sha1": "19d59edcab0be5737d560e80f8c8c4790367ffe0"
+    },
+    {
+      "path": "extensions/disable_audio.js",
+      "size": 2134,
+      "sha1": "21dd8a47696d188dffd515e542b2fada912a2845"
+    },
+    {
+      "path": "extensions/error_handler.js",
+      "size": 20178,
+      "sha1": "6b964603b2c2239960e55b1d0b18616bbfe1353b"
+    },
+    {
+      "path": "extensions/giveaways_engine.js",
+      "size": 48426,
+      "sha1": "d4a38456b8ac9c28f1ae5505aba6cb6aac1a703f"
+    }
+  ]
+}
